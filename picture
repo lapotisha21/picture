@@ -1,0 +1,9 @@
+import city
+from turtle import*
+speed(0)
+city.land_scape()
+city.block_of_flats()
+city.park()
+
+hideturtle()
+exitonclick()
